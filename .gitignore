@@ -1,0 +1,17 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Full dataset folder
+Image Classification CNN Keras Dataset/
+
+# Big CSV files
+input.csv
+input_test.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Virtual envs (اگر ساختی)
+venv/
+.env/
